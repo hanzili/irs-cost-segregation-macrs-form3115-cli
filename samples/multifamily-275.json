@@ -1,0 +1,82 @@
+{
+  "config": {
+    "propertyName": "Oakridge 24-Unit Multifamily Apartments",
+    "propertyType": "multifamily_275",
+    "structuralLife": 27.5,
+    "purchasePriceCents": 240000000,
+    "closingCostsCents": 6000000,
+    "landPctBps": 1800,
+    "placedInServiceYear": 2026,
+    "placedInServiceMonth": 3,
+    "currentTaxYear": 2026,
+    "bonusRatePct": 100,
+    "federalRateBps": 3700,
+    "stateRateBps": 500,
+    "includeNiit": false,
+    "taxStatus": "reps_active",
+    "annualPassiveIncomeCents": 15000000,
+    "discountRateBps": 700,
+    "studyFeeCents": 650000,
+    "exitHoldYears": 7,
+    "annualAppreciationBps": 300,
+    "sellingCostsBps": 400,
+    "ltcgFederalRateBps": 2000,
+    "sec1245RecaptureShareBps": 10000
+  },
+  "components": [
+    {
+      "id": "mf-1",
+      "name": "Kitchen Cabinetry, Millwork & Countertops",
+      "csiDivision": "Div 06 / 12",
+      "assetClass": "5yr",
+      "pctBps": 620,
+      "isQip": false,
+      "atgCitation": "IRS ATG Ch. 7 · Asset Class 57.0 / Rev. Proc. 87-56"
+    },
+    {
+      "id": "mf-2",
+      "name": "Carpeting, Vinyl Plank & Removable Flooring",
+      "csiDivision": "Div 09 Finishes",
+      "assetClass": "5yr",
+      "pctBps": 540,
+      "isQip": false,
+      "atgCitation": "Hospital Corp. of America (109 T.C. 21) · Non-permanent flooring"
+    },
+    {
+      "id": "mf-3",
+      "name": "Unit Appliances, Washers/Dryers & Window Blinds",
+      "csiDivision": "Div 11 / 12",
+      "assetClass": "5yr",
+      "pctBps": 480,
+      "isQip": false,
+      "atgCitation": "IRS ATG Residential Rental · Tangible Personal Property"
+    },
+    {
+      "id": "mf-4",
+      "name": "Dedicated Electrical Outlets, Specialty Lighting & Low-Voltage",
+      "csiDivision": "Div 16 Electrical",
+      "assetClass": "5yr",
+      "pctBps": 460,
+      "isQip": false,
+      "atgCitation": "IRS ATG Electrical Allocation · Dedicated Load"
+    },
+    {
+      "id": "mf-5",
+      "name": "Clubhouse Furniture, Leasing Office & Mailroom Fixtures",
+      "csiDivision": "Div 12 Furnishings",
+      "assetClass": "7yr",
+      "pctBps": 200,
+      "isQip": false,
+      "atgCitation": "Asset Class 00.11 Office Furniture & Fixtures"
+    },
+    {
+      "id": "mf-6",
+      "name": "Asphalt Parking, Curbing, Sidewalks, Fencing & Landscaping",
+      "csiDivision": "Div 02 Sitework",
+      "assetClass": "15yr",
+      "pctBps": 900,
+      "isQip": false,
+      "atgCitation": "Asset Class 00.3 Land Improvements (15-Yr 150% DB)"
+    }
+  ]
+}

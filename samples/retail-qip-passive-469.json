@@ -1,0 +1,73 @@
+{
+  "config": {
+    "propertyName": "Main Street Retail Plaza & Bistro Pad (IRC §469 Passive + QIP)",
+    "propertyType": "retail_restaurant",
+    "structuralLife": 39,
+    "purchasePriceCents": 185000000,
+    "closingCostsCents": 4500000,
+    "landPctBps": 2000,
+    "placedInServiceYear": 2026,
+    "placedInServiceMonth": 5,
+    "currentTaxYear": 2026,
+    "bonusRatePct": 100,
+    "federalRateBps": 3700,
+    "stateRateBps": 500,
+    "includeNiit": true,
+    "taxStatus": "passive_469",
+    "annualPassiveIncomeCents": 5000000,
+    "discountRateBps": 700,
+    "studyFeeCents": 600000,
+    "exitHoldYears": 7,
+    "annualAppreciationBps": 280,
+    "sellingCostsBps": 400,
+    "ltcgFederalRateBps": 2000,
+    "sec1245RecaptureShareBps": 10000
+  },
+  "components": [
+    {
+      "id": "ret-1",
+      "name": "Commercial Kitchen Plumbing, Grease Trap & Dedicated Exhaust",
+      "csiDivision": "Div 15 Mechanical",
+      "assetClass": "5yr",
+      "pctBps": 780,
+      "isQip": false,
+      "atgCitation": "IRS ATG Restaurant Matrix · Kitchen MEP"
+    },
+    {
+      "id": "ret-2",
+      "name": "Specialty Millwork, Decorative Lighting, Point-of-Sale Wiring & Signage",
+      "csiDivision": "Div 06 / 16",
+      "assetClass": "5yr",
+      "pctBps": 720,
+      "isQip": false,
+      "atgCitation": "Asset Class 57.0 Retail Trade Personal Property"
+    },
+    {
+      "id": "ret-3",
+      "name": "Accent Wall Coverings, Carpeting & Display Shelving",
+      "csiDivision": "Div 09 / 12",
+      "assetClass": "5yr",
+      "pctBps": 500,
+      "isQip": false,
+      "atgCitation": "IRS ATG Retail Finishes & Trade Fixtures"
+    },
+    {
+      "id": "ret-4",
+      "name": "Post-Acquisition Interior Tenant Buildout (Qualified Improvement Property)",
+      "csiDivision": "QIP Interior",
+      "assetClass": "15yr",
+      "pctBps": 650,
+      "isQip": true,
+      "atgCitation": "IRC §168(e)(6) Qualified Improvement Property (15-Yr Bonus Eligible)"
+    },
+    {
+      "id": "ret-5",
+      "name": "Surface Parking Lot, Lighting Poles, Curbing & Monument Sign Base",
+      "csiDivision": "Div 02 Sitework",
+      "assetClass": "15yr",
+      "pctBps": 850,
+      "isQip": false,
+      "atgCitation": "Asset Class 00.3 Land Improvements"
+    }
+  ]
+}

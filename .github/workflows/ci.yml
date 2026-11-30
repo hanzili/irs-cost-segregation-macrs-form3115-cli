@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [18, 20, 22]
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run unit & CLI tests
+        run: npm test
+      - name: Smoke-test CLI flags & subcommands
+        run: |
+          node bin/cli.mjs --version
+          node bin/cli.mjs --help > /dev/null
+          node bin/cli.mjs --demo --json > /dev/null
+          node bin/cli.mjs schedule --preset multifamily_275 --csv > /dev/null
+          node bin/cli.mjs catchup3115 --input samples/commercial-lookback-3115.json --json > /dev/null
+          node bin/cli.mjs recapture --preset hotel_hospitality > /dev/null
+          node bin/cli.mjs sensitivity --preset industrial_warehouse --json > /dev/null
+          node bin/cli.mjs presets > /dev/null
+          node bin/cli.mjs sample str_airbnb_39 | node bin/cli.mjs report -i - --bonus 60 --json > /dev/null

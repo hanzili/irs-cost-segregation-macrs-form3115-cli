@@ -1,0 +1,42 @@
+{
+  "name": "irs-cost-segregation-macrs-form3115-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for IRS real estate cost segregation: 8 IRS ATG property presets, IRS Pub. 946 MACRS Tables A-1/A-6/A-7a (5/7/15/27.5/39-yr), 6-scenario bonus depreciation sensitivity (100%-0%), exact $0.00 40-yr basis conservation, REPS/STR/469 PAL carryforward + NPV + ROI, Form 3115 DCN 7 IRC §481(a) look-back catch-up, §1245/§1250 exit recapture & §1031 exchange, and Form 4562 tie-out.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./engine": "./src/engine.mjs",
+    "./presets": "./src/presets.mjs",
+    "./formatters": "./src/formatters.mjs"
+  },
+  "bin": {
+    "cost-seg": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "cost-segregation",
+    "macrs",
+    "bonus-depreciation",
+    "form-3115",
+    "real-estate-tax",
+    "irs",
+    "accounting",
+    "cli",
+    "nodejs",
+    "local-first",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://costseg.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/irs-cost-segregation-macrs-form3115-cli.git"
+  }
+}

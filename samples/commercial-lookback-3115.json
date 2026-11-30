@@ -1,0 +1,46 @@
+{
+  "config": {
+    "propertyName": "Commerce Park Building A — 2024 Look-Back Study (Form 3115 DCN 7)",
+    "propertyType": "office_building",
+    "structuralLife": 39,
+    "purchasePriceCents": 450000000,
+    "closingCostsCents": 0,
+    "landPctBps": 2000,
+    "placedInServiceYear": 2024,
+    "placedInServiceMonth": 1,
+    "currentTaxYear": 2026,
+    "bonusRatePct": 60,
+    "federalRateBps": 3700,
+    "stateRateBps": 0,
+    "includeNiit": false,
+    "taxStatus": "reps_active",
+    "annualPassiveIncomeCents": 0,
+    "discountRateBps": 700,
+    "studyFeeCents": 850000,
+    "exitHoldYears": 7,
+    "annualAppreciationBps": 291,
+    "sellingCostsBps": 0,
+    "ltcgFederalRateBps": 2000,
+    "sec1245RecaptureShareBps": 10000
+  },
+  "components": [
+    {
+      "id": "cb-1",
+      "name": "Specialty Electrical, Carpeting, Cabinetry & Removable Partitions",
+      "csiDivision": "Div 06 / 09 / 16",
+      "assetClass": "5yr",
+      "pctBps": 1800,
+      "isQip": false,
+      "atgCitation": "IRS Pub. 946 Table A-1 · 5-Yr Tangible Personal Property (200% DB / HY)"
+    },
+    {
+      "id": "cb-2",
+      "name": "Asphalt Parking Lots, Curbing, Sidewalks, Drainage & Site Lighting",
+      "csiDivision": "Div 02 Sitework",
+      "assetClass": "15yr",
+      "pctBps": 1000,
+      "isQip": false,
+      "atgCitation": "Asset Class 00.3 Land Improvements (15-Yr 150% DB / HY)"
+    }
+  ]
+}

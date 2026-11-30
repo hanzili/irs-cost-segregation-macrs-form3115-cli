@@ -1,0 +1,73 @@
+{
+  "config": {
+    "propertyName": "Blue Ridge Luxury Short-Term Rental Cabin",
+    "propertyType": "str_airbnb_39",
+    "structuralLife": 39,
+    "purchasePriceCents": 95000000,
+    "closingCostsCents": 2500000,
+    "landPctBps": 2000,
+    "placedInServiceYear": 2026,
+    "placedInServiceMonth": 4,
+    "currentTaxYear": 2026,
+    "bonusRatePct": 100,
+    "federalRateBps": 3700,
+    "stateRateBps": 600,
+    "includeNiit": false,
+    "taxStatus": "str_loophole",
+    "annualPassiveIncomeCents": 0,
+    "discountRateBps": 700,
+    "studyFeeCents": 450000,
+    "exitHoldYears": 7,
+    "annualAppreciationBps": 350,
+    "sellingCostsBps": 500,
+    "ltcgFederalRateBps": 2000,
+    "sec1245RecaptureShareBps": 10000
+  },
+  "components": [
+    {
+      "id": "str-1",
+      "name": "Custom Kitchen Cabinetry, Island & Specialty Appliances",
+      "csiDivision": "Div 06 / 11",
+      "assetClass": "5yr",
+      "pctBps": 750,
+      "isQip": false,
+      "atgCitation": "IRS ATG §1245 Personal Property · Transient Lodging"
+    },
+    {
+      "id": "str-2",
+      "name": "Carpeting, Accent Millwork, Decorative Lighting & Smart Locks",
+      "csiDivision": "Div 09 / 16",
+      "assetClass": "5yr",
+      "pctBps": 680,
+      "isQip": false,
+      "atgCitation": "HCA Precedent · Decorative & Dedicated Systems"
+    },
+    {
+      "id": "str-3",
+      "name": "Hot Tub Plumbing/Electrical, Game Room & Theater Wiring",
+      "csiDivision": "Div 15 / 16",
+      "assetClass": "5yr",
+      "pctBps": 620,
+      "isQip": false,
+      "atgCitation": "Dedicated Mechanical & Electrical Connections"
+    },
+    {
+      "id": "str-4",
+      "name": "Turnkey STR Furnishings, Bedding & Outdoor Lounge Package",
+      "csiDivision": "Div 12 Furnishings",
+      "assetClass": "5yr",
+      "pctBps": 250,
+      "isQip": false,
+      "atgCitation": "Asset Class 57.0 Distributive Trades & Hospitality"
+    },
+    {
+      "id": "str-5",
+      "name": "Paved Driveway, Retaining Walls, Fire Pit Patio & Landscaping",
+      "csiDivision": "Div 02 Sitework",
+      "assetClass": "15yr",
+      "pctBps": 850,
+      "isQip": false,
+      "atgCitation": "Asset Class 00.3 Land Improvements"
+    }
+  ]
+}
