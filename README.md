@@ -5,6 +5,8 @@
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-brightgreen.svg)](package.json)
 [![Tests: 52 Passing](https://img.shields.io/badge/Tests-52%20passing-brightgreen.svg)](test/engine.test.mjs)
 
+> **Try it Free in Your Browser (100% Local, Zero Upload):** Model IRS Pub. 5653 Cost Segregation, MACRS depreciation tables, 100%–0% bonus depreciation sensitivity, STR/REPS §469 PAL carryforwards, Form 3115 (`DCN 7`) §481(a) catch-up deductions, and Form 4562 Excel/PDF workpapers with **zero property or tax data uploaded** — an instant, browser-local alternative to KBKG & Madison SPECS. Launch **[CostSegSheet (`https://costseg.hanzilla.co`)](https://costseg.hanzilla.co)** · Explore all offline finance tools at **[tools.hanzilla.co](https://tools.hanzilla.co)**
+
 A zero-dependency, 100% offline Node.js CLI & ESM library (`cost-seg`) for real estate CPAs, tax engineers, commercial property owners, STR operators, and financial software teams modeling **IRS Cost Segregation (Pub. 5653 ATG)**, **IRS Pub. 946 MACRS Tables A-1, A-6 & A-7a**, **6-scenario IRC §168(k) Bonus Depreciation sensitivity (`100%`–`0%`)**, **REPS / STR 7-Day / IRC §469 Passive Activity Loss (PAL) carryforward**, **Form 3115 (`DCN 7`) IRC §481(a) look-back catch-up deductions**, **Year-N Exit Recapture (§1245 ordinary vs. §1250 25% cap & §1031 exchange with post-TCJA §1245 boot)**, and **Form 4562 line tie-outs** — with **zero property appraisals, tax brackets, or investor workpapers ever leaving your machine**:
 
 1. **Exact Integer-Cent USD Arithmetic (Zero Floating-Point Drift):** Every depreciation schedule, bonus allowance, PAL carryforward, Form 3115 adjustment, and recapture bucket runs in exact integer cents with parts-per-million (`1,000,000 = 100.0000%`) MACRS tables and exact **`$0.00` 40-year depreciable basis conservation**.
@@ -12,9 +14,6 @@ A zero-dependency, 100% offline Node.js CLI & ESM library (`cost-seg`) for real 
 3. **Official IRS Pub. 946 MACRS Tables (`A-1`, `A-6`, `A-7a`) + 6-Scenario Bonus Sensitivity:** Models `5-Yr` (`200% DB / HY`), `7-Yr` (`200% DB / HY`), `15-Yr` (`150% DB / HY` & `QIP`), `27.5-Yr` Residential Mid-Month (`Table A-6`, all 12 months), and `39-Yr` Nonresidential Mid-Month (`Table A-7a`, all 12 months) across **`100%` (OBBBA / 2018–2022), `80%`, `60%`, `40%`, `20%`, and `0%`** bonus depreciation — always applying regular MACRS solely to the remaining `(1 - b)` non-bonus basis.
 4. **REPS, STR 7-Day Loophole & IRC §469 PAL Carryforward + NPV / Study ROI:** Computes Year-1 cash tax savings, 5-year cumulative tax shield, 40-year discounted PV/NPV net of study fee, Year-1 Study ROI multiple, and automatic suspended PAL absorption in crossover years or full release upon taxable exit (`§469(g)`).
 5. **Form 3115 (`DCN 7`) Look-Back Catch-Up, Exit Recapture & Form 4562 Tie-Out:** Calculates single-year negative `IRC §481(a)` catch-up deductions (`Rev. Proc. 2024-23`, `DCN 7`) without amended returns, separates `§1245` ordinary recapture and `15-Yr` accelerated excess over straight-line (`§1250(a)/(b)`) from `25%`-capped unrecaptured `§1250` gain and LTCG, compares taxable sale vs. `§1031` deferral (full vs. conservative post-TCJA `§1245` boot), and ties out every deduction to exact **IRS Form 4562 / Form 3115** lines.
-
-> **Prefer an interactive, 100% browser-local real estate cost segregation, MACRS & Form 3115 visual workbench (zero financial data uploaded to any server)?**
-> Use **[CostSegSheet (`https://costseg.hanzilla.co`)](https://costseg.hanzilla.co)** · Explore the full offline B2B finance toolkit at **[tools.hanzilla.co (`https://tools.hanzilla.co`)](https://tools.hanzilla.co)**.
 
 ## Quick Start
 
